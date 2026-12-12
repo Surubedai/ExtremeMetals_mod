@@ -8,10 +8,6 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 
-import java.util.EnumMap;
-import java.util.HashMap;
-import java.util.Map;
-
 public class ExtremeMetalsAddItems {
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(
             ForgeRegistries.ITEMS,
@@ -72,53 +68,10 @@ public class ExtremeMetalsAddItems {
             "raw_sphalerite",
             () -> new ItemCommonNormal(new Item.Properties()));
 
-
-    /*public static final RegistryObject<Item> SILVER_INGOT = ITEMS.register(
-            "silver_ingot",
-            () -> new ItemCommonNormal(new Item.Properties()));
-
-    public static final RegistryObject<Item> TIN_INGOT = ITEMS.register(
-            "tin_ingot",
-            () -> new ItemCommonNormal(new Item.Properties()));
-
-    public static final RegistryObject<Item> ZINC_INGOT = ITEMS.register(
-            "zinc_ingot",
-            () -> new ItemCommonNormal(new Item.Properties()));
-
-
-    public static final RegistryObject<Item> BRONZE_INGOT = ITEMS.register(
-            "bronze_ingot",
-            () -> new ItemCommonNormal(new Item.Properties()));
-
-    public static final RegistryObject<Item> BRASS_INGOT = ITEMS.register(
-            "brass_ingot",
-            () -> new ItemCommonNormal(new Item.Properties()));
-
-    public static final RegistryObject<Item> PIG_IRON_INGOT = ITEMS.register(
-            "pig_iron_ingot",
-            () -> new ItemCommonNormal(new Item.Properties()));
-
-    public static final RegistryObject<Item> STEEL_INGOT = ITEMS.register(
-            "steel_ingot",
-            () -> new ItemCommonNormal(new Item.Properties()));
-
-
-    public static final RegistryObject<Item> IRON_PLATE = ITEMS.register(
-            "iron_plate",
-            () -> new ItemCommonNormal(new Item.Properties()));
-
-    public static final RegistryObject<Item> BRONZE_PLATE = ITEMS.register(
-            "bronze_plate",
-            () -> new ItemCommonNormal(new Item.Properties()));
-
-    public static final RegistryObject<Item> BRASS_PLATE = ITEMS.register(
-            "brass_plate",
-            () -> new ItemCommonNormal(new Item.Properties()));*/
-
-
+    /*
     public static final RegistryObject<Item> IRON_ROD = ITEMS.register(
             "iron_rod",
-            () -> new ItemCommonNormal(new Item.Properties()));
+            () -> new ItemCommonNormal(new Item.Properties()));*/
 
 
     public static final RegistryObject<Item> UNSHAPED_BRASS_TURBINE_BLADES = ITEMS.register(

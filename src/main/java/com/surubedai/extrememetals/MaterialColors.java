@@ -19,6 +19,7 @@ public enum MaterialColors {
     public final int color;
     public final RegistryObject<Item> ingot;
     public final RegistryObject<Item> plate;
+    public final RegistryObject<Item> rod;
 
     MaterialColors(String name, int color) {
         this.name = name;
@@ -26,5 +27,6 @@ public enum MaterialColors {
         // コンストラクタ内で自動登録してフィールドに保持
         this.ingot = ExtremeMetalsAddItems.registerSimple(name + "_ingot");
         this.plate = ExtremeMetalsAddItems.registerSimple(name + "_plate");
+        this.rod = ExtremeMetalsAddItems.registerSimple(name + "_rod");
     }
 }

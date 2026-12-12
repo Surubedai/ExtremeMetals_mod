@@ -28,7 +28,7 @@ public class ExtremeMetalsItems {
             MaterialColors.BRONZE.plate.get(),
             MaterialColors.BRASS.plate.get(),
 
-            ExtremeMetalsAddItems.IRON_ROD.get(),
+            MaterialColors.IRON.rod.get(),
 
             ExtremeMetalsAddItems.UNSHAPED_BRASS_TURBINE_BLADES.get(),
             ExtremeMetalsAddItems.BRASS_TURBINE_BLADES.get(),

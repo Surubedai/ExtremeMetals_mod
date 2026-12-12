@@ -361,7 +361,7 @@ public class ExtremeMetalsRecipeProvider extends RecipeProvider {
         //steam lathe
         RecipebuilderSteamLathe.create(
             Ingredient.of(Tags.Items.INGOTS_IRON),
-            ExtremeMetalsAddItems.IRON_ROD.get(),
+            MaterialColors.IRON.rod.get(),
             1
         )
             .unlockedBy("has_iron", has(Items.IRON_INGOT))
@@ -424,7 +424,7 @@ public class ExtremeMetalsRecipeProvider extends RecipeProvider {
             Ingredient.of(Tags.Items.INGOTS_IRON),
             Ingredient.of(ExtremeMetalsAddItems.WEIGHT.get()),
             RecipeCategory.MISC,
-            ExtremeMetalsAddItems.IRON_ROD.get()
+            MaterialColors.IRON.rod.get()
         )
             .unlocks("has_rod_mold", has(ExtremeMetalsAddItems.DISPOSABLE_ROD_MOLD.get()))
             .save(consumer, ResourceLocation.fromNamespaceAndPath(ExtremeMetalsMain.MODID, "smithing/rod/iron"));
