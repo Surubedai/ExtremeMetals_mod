@@ -434,7 +434,7 @@ public class ExtremeMetalsRecipeProvider extends RecipeProvider {
             Ingredient.of(brassPlateTag),
             Ingredient.of(ExtremeMetalsAddItems.WEIGHT.get()),
             RecipeCategory.MISC,
-            ExtremeMetalsAddItems.BRASS_GEAR.get()
+            MaterialColors.BRASS.gear.get()
         )
             .unlocks("has_gear_mold", has(ExtremeMetalsAddItems.DISPOSABLE_GEAR_MOLD.get()))
             .save(consumer, ResourceLocation.fromNamespaceAndPath(ExtremeMetalsMain.MODID, "smithing/gear/brass"));

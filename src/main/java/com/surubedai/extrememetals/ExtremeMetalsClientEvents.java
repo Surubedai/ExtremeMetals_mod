@@ -32,7 +32,8 @@ public class ExtremeMetalsClientEvents {
                     (stack, tintIndex) -> tintIndex == 0 ? mat.color : -1,
                     mat.ingot.get(),
                     mat.plate.get(),
-                    mat.rod.get()
+                    mat.rod.get(),
+                    mat.gear.get()
             );
         }
     }

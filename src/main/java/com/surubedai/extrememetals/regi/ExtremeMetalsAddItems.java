@@ -68,12 +68,6 @@ public class ExtremeMetalsAddItems {
             "raw_sphalerite",
             () -> new ItemCommonNormal(new Item.Properties()));
 
-    /*
-    public static final RegistryObject<Item> IRON_ROD = ITEMS.register(
-            "iron_rod",
-            () -> new ItemCommonNormal(new Item.Properties()));*/
-
-
     public static final RegistryObject<Item> UNSHAPED_BRASS_TURBINE_BLADES = ITEMS.register(
             "unshaped_brass_turbine_blades",
             () -> new ItemCommonNormal(new Item.Properties()));
@@ -81,11 +75,6 @@ public class ExtremeMetalsAddItems {
     public static final RegistryObject<Item> BRASS_TURBINE_BLADES = ITEMS.register(
             "brass_turbine_blades",
             () -> new ItemCommonNormal(new Item.Properties()));
-
-    public static final RegistryObject<Item> BRASS_GEAR = ITEMS.register(
-            "brass_gear",
-            () -> new ItemCommonNormal(new Item.Properties()));
-
 
     public static final RegistryObject<Item> DISPOSABLE_PLATE_MOLD = ITEMS.register(
             "disposable_plate_mold",

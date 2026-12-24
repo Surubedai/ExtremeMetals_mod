@@ -17,6 +17,7 @@ public class ExtremeMetalsItemModelProvider extends ItemModelProvider {
         ResourceLocation baseIngotTexture = modLoc("item/base_ingot");
         ResourceLocation basePlateTexture = modLoc("item/base_plate");
         ResourceLocation baseRodTexture = modLoc("item/base_rod");
+        ResourceLocation baseGearTexture = modLoc("item/base_gear");
 
         for (MaterialColors mat : MaterialColors.values()) {
             // すべてのインゴットで同じ base_ingot.png を指定
@@ -30,6 +31,10 @@ public class ExtremeMetalsItemModelProvider extends ItemModelProvider {
             // すべての棒で同じ base_rod.png を指定
             withExistingParent(mat.rod.getId().getPath(), mcLoc("item/generated"))
                     .texture("layer0", baseRodTexture);
+
+            // すべての歯車で同じ base_gear.png を指定
+            withExistingParent(mat.gear.getId().getPath(), mcLoc("item/generated"))
+                    .texture("layer0", baseGearTexture);
         }
     }
 }

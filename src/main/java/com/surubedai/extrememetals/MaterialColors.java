@@ -20,6 +20,7 @@ public enum MaterialColors {
     public final RegistryObject<Item> ingot;
     public final RegistryObject<Item> plate;
     public final RegistryObject<Item> rod;
+    public final RegistryObject<Item> gear;
 
     MaterialColors(String name, int color) {
         this.name = name;
@@ -28,5 +29,6 @@ public enum MaterialColors {
         this.ingot = ExtremeMetalsAddItems.registerSimple(name + "_ingot");
         this.plate = ExtremeMetalsAddItems.registerSimple(name + "_plate");
         this.rod = ExtremeMetalsAddItems.registerSimple(name + "_rod");
+        this.gear =  ExtremeMetalsAddItems.registerSimple(name + "_gear");
     }
 }

@@ -33,7 +33,7 @@ public class ExtremeMetalsItems {
             ExtremeMetalsAddItems.UNSHAPED_BRASS_TURBINE_BLADES.get(),
             ExtremeMetalsAddItems.BRASS_TURBINE_BLADES.get(),
 
-            ExtremeMetalsAddItems.BRASS_GEAR.get(),
+            MaterialColors.BRASS.gear.get(),
 
             ExtremeMetalsAddItems.SODIUM_HYDROXIDE.get(),
             ExtremeMetalsAddItems.ZINC_OXIDE.get(),
